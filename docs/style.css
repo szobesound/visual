@@ -1,0 +1,8 @@
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:#0b0b0d;color:#eee}
+body{padding:36px;display:flex;flex-direction:column;gap:20px}
+header h1{font-size:28px;margin:0 0 6px 0}
+header p{margin:0;color:#cfcfcf}
+main{max-width:900px}
+pre{background:#060606;border:1px solid rgba(255,255,255,0.04);padding:12px;border-radius:6px;overflow:auto}
+code{color:#d6d6d6;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,monospace;font-size:13px}
+a{color:#7bd389}

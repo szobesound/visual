@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>visual — Code Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>visual</h1>
+    <p>Interactive page for the repository's code and examples.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Overview</h2>
+      <p>This page hosts short examples, snippets, and instructions for the <strong>visual</strong> project.</p>
+    </section>
+
+    <section>
+      <h2>Example Code</h2>
+      <pre><code>// Example snippet
+function helloVisual() {
+  console.log('Hello from visual');
+}
+
+helloVisual();
+</code></pre>
+    </section>
+
+    <section>
+      <h2>How to view locally</h2>
+      <p>From the repository root run:</p>
+      <pre><code>cd docs
+python3 -m http.server 8000
+</code></pre>
+      <p>Then open <a href="http://localhost:8000">http://localhost:8000</a> in your browser.</p>
+    </section>
+  </main>
+
+</body>
+</html>
